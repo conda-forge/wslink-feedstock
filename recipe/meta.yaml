@@ -1,4 +1,4 @@
-{% set version = "2.6.1" %}
+{% set version = "2.7.0" %}
 
 package:
   name: wslink
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/w/wslink/wslink-{{ version }}.tar.gz
-  sha256: 391fbd48610c6d502df6705850048ffb0b836b11de56eb58102e2058b4d4b324
+  sha256: 6de7468e1a729625545d0471c3ea939eff74086425b7583c9602b9889bce0ae6
 
 build:
   noarch: python
